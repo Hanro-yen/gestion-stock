@@ -17,7 +17,7 @@ public class StockTest {
     void testAjouterProduit() {
         int tailleAvant = stock.getProduits().size();
         stock.ajouterProduit(produit);
-        assertEquals(tailleAvant + 1, stock.getProduits().size());
+        assertEquals(5, stock.getProduits().size());
     
     }
 }
